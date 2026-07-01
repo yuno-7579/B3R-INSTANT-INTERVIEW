@@ -1,0 +1,12 @@
+{
+  "name": "b3r-instant-interview-bot",
+  "version": "1.0.0",
+  "description": "بوت شراء المقابلة الفورية لدخول مدينة B3R RP",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
